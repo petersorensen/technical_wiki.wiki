@@ -1,1 +1,6 @@
-Welcome to the technical_wiki wiki!
+BreadCrums: [[Home]]->[[Technical homepage]]
+
+ [[AI-Planning]]
+ [[WPF]]
+ [[WindowsPhone]]
+ [[Android]]
