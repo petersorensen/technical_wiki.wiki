@@ -1,0 +1,29 @@
+
+And speaking of talent, the best of the best from last year2013 are:
+
+Android:  CraigDJ  Android vs. CraigDJ
+http://www.codeproject.com/Articles/700912/Android-vs-CraigDJ
+
+C#:       S. M. Ahasan Habib   Sexy C#
+http://www.codeproject.com/Articles/696879/Sexy-Csharp
+
+C++:      Volynsky Alex        Quick start unit test - How to start working with 
+the Google C++ Testing Framework in less than 10 minutes
+http://www.codeproject.com/Articles/696481/Quick-start-unit-test-How-to-start-working-with-th
+
+Database: Sander Rossel        Querying SQL Server 2012: Part 1
+http://www.codeproject.com/Articles/690340/Querying-SQL-Server-2012-Part-I
+
+Web:      Sacha Barber         Responsive Web Design Using Twitter Bootstrap
+http://www.codeproject.com/Articles/691182/Responsive-Web-Design-Using-Twitter-Bootstrap
+
+Mobile:   Khademul Basher      Apply Here Map in Windows Phone HTML5 Apps
+http://www.codeproject.com/Articles/691691/Apply-Here-Map-in-Windows-Phone-HTML5-Apps
+
+VB.NET:   Mr. Xie.G.Gang       Develop a Plugin extension for your VisualBasic 
+application
+http://www.codeproject.com/Articles/703590/Develop-a-Plugin-extension-for-your-VisualBasic-ap
+
+Overall:  Monjurul Habib       Agile software development, steps to work with 
+Requirements, Estimation and Planning
+http://www.codeproject.com/Articles/674450/Agile-software-development-steps-to-work-with-Requ
