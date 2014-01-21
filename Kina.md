@@ -1,4 +1,4 @@
-BreadCrums: [[Home]]->[[Technical homepage]]->[[Kina]]
+BreadCrums: [[Home]]->[[Kina]]
 
 Porcelain og perioder
  http://gotheborg.com/marks/qingmarks.shtml
