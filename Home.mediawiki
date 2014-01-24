@@ -1,8 +1,14 @@
 BreadCrums: [[Home]]->[[Technical homepage]]
 
 [[AI-Planning]]
- [[WPF]]
- [[WindowsPhone]]
+
+[[WPF]]
+
+[[WindowsPhone]]
+
 [[Android]]
+
 [[Kina]]
+
 [[Code Project]]
+
