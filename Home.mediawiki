@@ -1,6 +1,6 @@
 BreadCrums: [[Home]]->[[Technical homepage]]
 
- [[AI-Planning]]
+[[AI-Planning]]
  [[WPF]]
  [[WindowsPhone]]
  [[Android]]
