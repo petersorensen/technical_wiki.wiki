@@ -8,3 +8,47 @@ http://www.youtube.com/watch?v=VSORXtMabis
 
 Chinese art museum
 http://www.chinaonlinemuseum.com/painting-rooster.php
+
+HTML>
+   <HEAD>
+      <TITLE>
+         A Small Hello 
+      </TITLE>
+   </HEAD>
+<BODY link="red" bgcolor="#C0C0C0">
+   
+   <P ALIGN=RIGHT>
+   <A href="http://www.google.com">Google</A><br /> 
+   <A href="http://www.ted.com/">TED</A><br /> 
+   <A href="http://www.yahoo.com">Yahoo</A><br /> 
+   <A href="http://www.kms.dk">KMS</A><br /> 
+   <A href="http://kmswiki1.kmsext.dk/wiki/index.php/Forside">MapCheck Wiki</A><br />
+   <A href="http://fottestupload.kms.dk:8080/FOTwus/FOTDataUpload.jsp">FOT2007 upload</A><br />
+   <A href="http://www.vimeo.com/899301">INXS</A><br />
+   <A href="http://www.w3.org/2001/03/webdata/xsv">Scema validator</A><br />
+   <A href="http://www.youtube.com/watch?v=aOY16GlqrPw&feature=related">Embryo</A><br />
+   <A href="http://www.youtube.com/watch?v=qFjP-OJ7Bh4&NR=1&feature=fvwp">S&C</A><br />
+   <A href="http://www.merriam-webster.com/dictionary">Merriam-Webster Dictionary</A><br />
+   <A href="http://www.urbandictionary.com/">Urban Dictionary</A><br />
+   <A href="http://ordnet.dk/ddo/">Det danske Sprog</A><br />
+   <A href="hhttp://sit1105183:8089/SpecInfoOnlineGwtProj/SImodule.html">SpecInfo</A><br />
+   <A href="http://kmsfotappl.kms.adroot.dk:8080/SpecInfoOfflineProj/SpecInfoOfflineProj.html">SpecInfo-Out</A><br />
+   <A href="http://www.timeanddate.com/worldclock/city.html?n=69">DK-time</A><br/>
+   <A href="http://intranet.mim.dk/vaerktoejer/miljoedata-GIS/GIS-geodata/Sider/Kortviseren.aspx"> Kortviseren</A><br />
+   <A href="http://kmsbug1.kmsext.dk/mantisbt-1.1.7/login_page.php"> Mantis</A><br />
+   <A href="http://kms.facthandler.dk/"> PPM</A><br />
+   <A href="http://intranet.mim.dk/medarbejderen/Medarbejdervisning/default.aspx"> Telefonbog</A><br />
+   <A href="http://www.tartanracing.org/blog/index.html"> tartan racing</A><br /> 
+   <A href="https://fotupload.kms.dk/FOTwus/FOTDataUpload.jsp"> FOT Upload</A><br /> 
+   <A href="http://fotdownload.kms.dk/"> FOT Download</A><br />
+   <A href="http://fottestdownload.kms.dk/"> FOT Test Download</A><br />
+   <A href="http://kmsfas.kms.adroot.dk:8080/FAS/FASmanagerProj/FASmanagerProj.html"> FOT Overvågning</A><br />
+   <A href="http://fotbrowser.kms.dk/fotbrowser"> FOT Browser</A><br />
+   <A href="http://intranet.mim.dk/vaerktoejer/Digital_Forvaltning/Lokal_Digitale_Services/KMS/Lists/MIT%20ServiceDesk/AllItems.aspx"> Job Done</A><br />
+   <A href="http://mim.digamb.dk"> Digitale kompetancer</A><br />
+   <A href="https://github.com/petersorensen/technical_wiki/wiki"> Github Wiki</A><br />
+   
+   </P>  
+
+</BODY>
+</HTML>
