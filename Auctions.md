@@ -12,3 +12,4 @@ frankring
 
 http://www.interencheres.com/fr/meubles-objets-art/calendrier-ventes-aux-encheres.html
 
+http://www.chaville-encheres.com/
