@@ -2,9 +2,9 @@ Breadcrums: [[Home]]->[[Auctions]]
 
 http://www.liveauctioneers.com/dashboard
 
-auctionet.com
+www.auctionet.com
 
-lauritz.com
+www.lauritz.com
 
 www.stadsauktion.se
 
