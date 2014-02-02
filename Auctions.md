@@ -8,3 +8,7 @@ www.lauritz.com
 
 www.stadsauktion.se
 
+frankring
+
+http://www.interencheres.com/fr/meubles-objets-art/calendrier-ventes-aux-encheres.html
+
