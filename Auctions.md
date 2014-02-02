@@ -16,3 +16,6 @@ http://www.chaville-encheres.com/
 
 http://www.gazette-drouot.com/
 
+malerier http://www.turquin.fr/
+
+størst i frankrig www.tajan.com
