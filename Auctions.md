@@ -20,7 +20,9 @@ malerier http://www.turquin.fr/
 
 størst i frankrig www.tajan.com
 
-web frankrig  http://www.webencheres.com/
+web frankrig  http://www.webencheres.com/  (dårlig )
+
+Artcurial and Drouot are the best known in Paris
 
 stor i tyskland   www.villa-grisebach.de
 
