@@ -19,3 +19,8 @@ http://www.gazette-drouot.com/
 malerier http://www.turquin.fr/
 
 størst i frankrig www.tajan.com
+
+web frankrig  http://www.webencheres.com/
+
+stor i tyskland   www.villa-grisebach.de
+
