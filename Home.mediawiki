@@ -8,6 +8,8 @@ BreadCrums: [[Home]]->[[Technical homepage]]
 
 [[Android]]
 
+[[Test in Visual Studio]]
+
 [[Kina]]
 
 [[Code Project]]
