@@ -14,7 +14,7 @@ unit test anatomi : http://msdn.microsoft.com/en-us/library/ms182517(v=vs.90).as
 
 Start her i MS doku: http://msdn.microsoft.com/en-us/library/ms182409.aspx
 
-Bog om MS Team Foundation Server - http://www.amazon.com/Visual-Studio-Team-Foundation-Server/dp/0321864875
+Bog om MS Team Foundation Server - http://www.amazon.com/Visual-Studio-Team-Foundation-Server/dp/0321864875  - Visual Studio Team Foundation Server 2012: Adopting Agile Software Practices: From Backlog to Continuous Feedback (3rd Edition) (Microsoft Windows Development Series) 
 
 
 
