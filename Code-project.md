@@ -28,3 +28,6 @@ http://www.codeproject.com/Articles/703590/Develop-a-Plugin-extension-for-your-V
 Overall:  Monjurul Habib       Agile software development, steps to work with 
 Requirements, Estimation and Planning
 http://www.codeproject.com/Articles/674450/Agile-software-development-steps-to-work-with-Requ
+
+TODOList implementering
+http://www.codeproject.com/Articles/5371/ToDoList-B-Beta-Release-An-effective-and-flexible
