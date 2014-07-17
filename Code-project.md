@@ -31,3 +31,7 @@ http://www.codeproject.com/Articles/674450/Agile-software-development-steps-to-w
 
 TODOList implementering
 http://www.codeproject.com/Articles/5371/ToDoList-B-Beta-Release-An-effective-and-flexible
+
+   o Learn MVC (Model View Controller) step by step in 7 days – Day
+     1 - Shivprasad koirala
+     http://www.codeproject.com/Article.aspx?tag=198374986100545357&_z=6949118
