@@ -1,3 +1,8 @@
+If programming languages were vehicles
+    An oldie, but a goldie
+    Source: Crashworks
+    http://www.codeproject.com/News.aspx?ntag=19837497472695425&_z=6949118
+
 PDF File Writer C# Class Library (Version 1.8) - Uzi Granot
      http://www.codeproject.com/Article.aspx?tag=198374989783135415&_z=6949118
 
