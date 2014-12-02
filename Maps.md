@@ -1,3 +1,3 @@
-BreadCrums: [[Home]]->[[Technical homepage]]->[[Maps]]
+BreadCrums: [[Home]]->[[Maps]]
 
 https://content.zeemaps.com/
