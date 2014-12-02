@@ -1,4 +1,4 @@
-BreadCrums: [[Home]]->[[Technical homepage]]
+BreadCrums: [[Home]]->[[technical_wiki]]
 
 [[AI-Planning]]
 
