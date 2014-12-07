@@ -1,6 +1,6 @@
 BreadCrums: [[Home]]->[[technical_wiki]]
 
-[[AI-Planning]]
+[[AI]]
 
 [[WPF]]
 
