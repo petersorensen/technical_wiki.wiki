@@ -4,6 +4,8 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 
 [[WPF]]
 
+[[Programmering-diverse]]
+
 [[WindowsPhone]]
 
 [[Android]]
