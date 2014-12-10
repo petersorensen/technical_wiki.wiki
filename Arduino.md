@@ -1,4 +1,4 @@
-[[wiki]]
+[[home]]
 
 Arduino
 
