@@ -1,5 +1,7 @@
 BreadCrums: [[Home]]->[[Kina]]
 
+Chinese grammer wiki: http://resources.allsetlearning.com/chinese/grammar/
+
 Porcelain og perioder
 http://gotheborg.com/marks/qingmarks.shtml
 
