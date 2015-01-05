@@ -12,3 +12,9 @@ http://www.codeproject.com/Articles/257589/An-Idiots-Guide-to-Cplusplus-Template
   - John Atten (9 Dec 2014)
     When one is developing in .NET with Visual Studio and other Microsoft tools, it is easy to lose sight of alternative solutions to common problems. MS does a competent job of creating a tightly integrated development tool chain, where available MS products (both free and paid) offer reasonable defaul
     http://www.codeproject.com/Article.aspx?tag=198374992203855504&_z=6949118
+
+
+Functional Programming should be your #1 priority for 2015
+    I'll add it to my queue, but that's being processed asynchronously    
+        Source: Medium
+        http://www.codeproject.com/News.aspx?ntag=19837497524155530&_z=6949118        
