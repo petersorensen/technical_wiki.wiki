@@ -27,3 +27,5 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 [[Auctions]]
 
 http://www.anchorenglish.com/about.htm
+
+[[Horoskop]]
