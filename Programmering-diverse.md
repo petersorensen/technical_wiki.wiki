@@ -31,3 +31,10 @@ IBM brings more Watson smarts to developers
      - Afzaal Ahmad Zeeshan (5 Feb 2015)
     This article explains the core concepts about sending the emails over .NET framework and the problems that new .NET developers face in using them also some tips for removing very basic errors. 
     http://www.codeproject.com/Article.aspx?tag=198374992471215562&_z=6949118
+
+Design and Architecture
+
+    Introduction to Object Oriented Programming Concepts (OOP) and More
+     - Nirosh (5 Feb 2015)
+    This article helps to understand OOP concepts, focusing on .NET/ C#. This is written in the form of asking questions and writing answers to them, making it easy to understand.
+    http://www.codeproject.com/Article.aspx?tag=198374983932825562&_z=6949118
