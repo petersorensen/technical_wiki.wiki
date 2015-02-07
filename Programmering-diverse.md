@@ -24,3 +24,10 @@ IBM brings more Watson smarts to developers
     "Come, Watson, come! The game is afoot."    
         Source: PC World
         http://www.codeproject.com/News.aspx?ntag=19837497523165562&_z=6949118         
+
+.NET Framework
+
+    Sending emails over .NET framework, and general problems – using C# code
+     - Afzaal Ahmad Zeeshan (5 Feb 2015)
+    This article explains the core concepts about sending the emails over .NET framework and the problems that new .NET developers face in using them also some tips for removing very basic errors. 
+    http://www.codeproject.com/Article.aspx?tag=198374992471215562&_z=6949118
