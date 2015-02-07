@@ -17,4 +17,10 @@ http://www.codeproject.com/Articles/257589/An-Idiots-Guide-to-Cplusplus-Template
 Functional Programming should be your #1 priority for 2015
     I'll add it to my queue, but that's being processed asynchronously    
         Source: Medium
-        http://www.codeproject.com/News.aspx?ntag=19837497524155530&_z=6949118        
+        http://www.codeproject.com/News.aspx?ntag=19837497524155530&_z=6949118    
+
+        
+IBM brings more Watson smarts to developers
+    "Come, Watson, come! The game is afoot."    
+        Source: PC World
+        http://www.codeproject.com/News.aspx?ntag=19837497523165562&_z=6949118         
