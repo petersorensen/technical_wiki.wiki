@@ -38,3 +38,10 @@ Design and Architecture
      - Nirosh (5 Feb 2015)
     This article helps to understand OOP concepts, focusing on .NET/ C#. This is written in the form of asking questions and writing answers to them, making it easy to understand.
     http://www.codeproject.com/Article.aspx?tag=198374983932825562&_z=6949118
+
+    fastJSON
+     - Mehdi Gholam (24 Feb 2015)
+    Smallest,
+fastest polymorphic JSON serializer (with Silverlight4 and MonoDroid support)
+ 
+http://www.codeproject.com/Article.aspx?tag=198374985290015581&_z=6949118
