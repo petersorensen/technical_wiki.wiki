@@ -1,4 +1,5 @@
-
+Design af Screen layout
+http://www.stumbleupon.com/su/25vt3i/OcR+C1Df:5UNVfwQv/designingwebinterfaces.com/designing-web-interfaces-12-screen-patterns
 
 Five Popular Myths about C++, Part 1
     Yeah, what does that guy know about C++?    
