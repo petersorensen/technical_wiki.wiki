@@ -1,3 +1,10 @@
+Bringing Clang to Windows
+    "Clang, clang, clang went the
+trolley"    
+        Source: Visual C blog
+       
+http://www.codeproject.com/News.aspx?ntag=19837497531895649&_z=6949118  
+
 Design af Screen layout
 http://www.stumbleupon.com/su/25vt3i/OcR+C1Df:5UNVfwQv/designingwebinterfaces.com/designing-web-interfaces-12-screen-patterns
 
