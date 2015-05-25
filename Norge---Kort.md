@@ -9,3 +9,5 @@ Geonorge: http://kartverket.no/Geonorge/
  den nasjonale geoportalen (www.geonorge.no):
 
 Validering metadata: https://validering.geonorge.no/
+
+Inspire metadata evaluering http://inspire-geoportal.ec.europa.eu/validator2/#
