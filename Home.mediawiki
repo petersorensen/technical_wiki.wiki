@@ -18,6 +18,8 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 
 [[Maps]]
 
+[[Norge - Kort]]
+
 [[Test in Visual Studio]]
 
 [[Tegning i Browser]]
