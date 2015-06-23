@@ -4,3 +4,9 @@ SVG-Edit 2.4 :  https://code.google.com/p/svg-edit/ http://www.youtube.com/watch
 
 TypeScript: http://www.typescriptlang.org/Tutorial
 
+Learning Modern OpenGL
+     - Bartlomiej Filipek (19 Jun 2015)
+    A little
+guide about modern OpenGL and why it gives us so much value.
+   
+http://www.codeproject.com/Article.aspx?tag=198374991458985698&_z=6949118
