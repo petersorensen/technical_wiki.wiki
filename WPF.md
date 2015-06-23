@@ -23,3 +23,13 @@ was missing some BLOB support,...  Switching to the native source project was
 easier than expected and provided significant functionality benefits.
    
 http://www.codeproject.com/Article.aspx?tag=198374993733385698&_z=6949118
+
+C#
+
+    Plain C# implementation of WPF Concepts - Part 1
+AProps and Introduction to Bindings
+     - Nick Polyak (8 Jun 2015)
+   
+Implementating Attached Properties and Bindings outside of WPF, in plain C#
+   
+http://www.codeproject.com/Article.aspx?tag=198374994018975685&_z=6949118
