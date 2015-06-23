@@ -14,3 +14,12 @@ ever need to debug your XAML
         Source: Visual Studio blog
        
 http://www.codeproject.com/News.aspx?ntag=19837497521235581&_z=6949118 
+
+    Full Service SQLite for WPF (including file
+handling)
+     - jro.johnro (20 Jun 2015)
+    System.Data.SQLite is great, but
+was missing some BLOB support,...  Switching to the native source project was
+easier than expected and provided significant functionality benefits.
+   
+http://www.codeproject.com/Article.aspx?tag=198374993733385698&_z=6949118
