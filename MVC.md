@@ -5,6 +5,9 @@ Full video: http://www.patrickvideos.com/#!usa--world/cxhd
 
 2days video:  https://www.youtube.com/watch?v=Lp7nSImO5vk
 
+Questpond video training i 8 måneder for .net del: 
+http://questpond.com/ordernow.php?image.x=57&image.y=17#paypal
+
 netresourcer:
 http://mvc4beginner.com/
 
