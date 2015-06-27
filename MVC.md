@@ -3,6 +3,8 @@ https://www.youtube.com/watch?v=VAtVv1Q7ufM
 
 Full video: http://www.patrickvideos.com/#!usa--world/cxhd
 
+2days video:  https://www.youtube.com/watch?v=Lp7nSImO5vk
+
 netresourcer:
 http://mvc4beginner.com/
 
