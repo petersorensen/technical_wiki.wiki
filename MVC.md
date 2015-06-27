@@ -1,9 +1,13 @@
 Video kursus
 https://www.youtube.com/watch?v=VAtVv1Q7ufM
 
+Full video: http://www.patrickvideos.com/#!usa--world/cxhd
+
 netresourcer:
 http://mvc4beginner.com/
+
 http://www.c-sharpcorner.com/UploadFile/g_arora/Asp-Net-mvc-series-for-beginners-part-1/
+
 http://www.codeproject.com/Articles/575397/An-Absolute-Beginners-Tutorial-on-ASP-NET-MVC-for
 
 Bøger:
