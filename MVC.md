@@ -24,3 +24,5 @@ Shape læser:
 Downloaded link 2 som anbefalet for at klare "Microsoft.Jet.OLEDB.4.0" error: https://social.msdn.microsoft.com/Forums/en-US/1d5c04c7-157f-4955-a14b-41d912d50a64/how-to-fix-error-the-microsoftaceoledb120-provider-is-not-registered-on-the-local-machine?forum=vstsdb
 
 link fra microsoft: https://www.microsoft.com/en-us/download/confirmation.aspx?id=23734
+
+http://stackoverflow.com/questions/75705/how-to-read-write-dbase-iii-files-using-c-net-odbc-or-ole
