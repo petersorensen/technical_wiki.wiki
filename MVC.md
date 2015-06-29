@@ -18,3 +18,7 @@ http://www.c-sharpcorner.com/UploadFile/g_arora/Asp-Net-mvc-series-for-beginners
 http://www.codeproject.com/Articles/575397/An-Absolute-Beginners-Tutorial-on-ASP-NET-MVC-for
 
 Bøger:
+
+
+Shape læser:
+Downloaded link 2 som anbefalet for at klare "Microsoft.Jet.OLEDB.4.0" error: https://social.msdn.microsoft.com/Forums/en-US/1d5c04c7-157f-4955-a14b-41d912d50a64/how-to-fix-error-the-microsoftaceoledb120-provider-is-not-registered-on-the-local-machine?forum=vstsdb
