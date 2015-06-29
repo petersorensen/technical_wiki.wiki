@@ -26,3 +26,5 @@ Downloaded link 2 som anbefalet for at klare "Microsoft.Jet.OLEDB.4.0" error: ht
 link fra microsoft: https://www.microsoft.com/en-us/download/confirmation.aspx?id=23734
 
 http://stackoverflow.com/questions/75705/how-to-read-write-dbase-iii-files-using-c-net-odbc-or-ole
+
+http://docs.30c.org/conn/Articles/Show/using-jet-in-64-bit-environments.html
