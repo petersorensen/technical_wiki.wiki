@@ -37,3 +37,6 @@ http://www.codeproject.com/Article.aspx?tag=198374994018975685&_z=6949118
 Wpf vs. win8 store  http://jesseliberty.com/2013/03/29/windows-8-store-applications-vs-wpf-applications/
 
 undersøg PRISM og WinRT
+
+AFAIK - as far as i know
+IMHO - inmy humble opinon
