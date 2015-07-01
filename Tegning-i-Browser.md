@@ -12,4 +12,4 @@ guide about modern OpenGL and why it gives us so much value.
 http://www.codeproject.com/Article.aspx?tag=198374991458985698&_z=6949118
 
 diagrammer i browser:
-http://gojs.net/latest/samples/index.html
+http://gojs.net/latest/samples/index.html med introduction http://gojs.net/latest/learn/index.html
