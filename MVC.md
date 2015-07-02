@@ -1,3 +1,12 @@
+Introduction codeproject 4.5 :
+
+First MVC Application for Beginner's
+     - Singh Deepika (30 Jun 2015)
+    This article will step by step guide you through the
+Flow of MVC application clearing your basic concepts of MVC
+   
+http://www.codeproject.com/Article.aspx?tag=198374991822255707&_z=6949118
+
 Video kursus
 https://www.youtube.com/watch?v=VAtVv1Q7ufM
 
