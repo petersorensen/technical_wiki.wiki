@@ -13,7 +13,7 @@ I år vil din økonomi se nye positive horisonter. Dette skyldes primært planet
 Du vil rende ind i problemer i 1. halvdel af 2015. Dit helbred vil desværre tage en drejning mod det værre. Du kan føle dig livstræt og deprimeret og det vil unægteligt påvirke dit helbred samlet set. Heldigvis vil skuden vende omkring juni måned. Dit mentale helbred vil være i top til sommer, men du bør stadig holde fokus på vægt og motion. Brug sommeren på at blomstre fysisk og kast alt negativt fra dig. Det er afgørende for din succes, at du går 2. halvdel af 2015 i møde med et stærkt sind og et godt helbred.
 
 http://mashable.com/2015/07/02/youtuber-fights-beauty-standards/
-
+http://mashable.com/2015/07/02/youtuber-fights-beauty-standards/#ooid=cwbXd2dTo6Hcnj5EHXiK-LbPTXy2j8f_
 # Fisk
 
 2015 vil stille større krav til dig en de forgangne par år. Dette kommer til at gøre dig mere målrettet og handledygtig. Husk at fortag alle handlinger på et konstruktivt grundlag. Forsøg at holde balancen mellem arbejdet og privaten. Din spontanitet får ingen nyttig funktion i år, så gem den af vejen til næste år. Dit personlige og professionelle liv vil begge bliver konsolideret i løbet af året. Der vil være perioder, hvor du får lyst til at give op – altså stik modsat prognosen for 2015. Vær ikke bange for at bede om hjælp, når det ser mest sort ud.
