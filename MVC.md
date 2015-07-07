@@ -26,6 +26,14 @@ http://www.c-sharpcorner.com/UploadFile/g_arora/Asp-Net-mvc-series-for-beginners
 
 http://www.codeproject.com/Articles/575397/An-Absolute-Beginners-Tutorial-on-ASP-NET-MVC-for
 
+
+Angular JS Application with MVC 6, Web API 2, ASPNET 5 and Gulp – Part 1
+     -
+Mostafa Asaduzzaman (6 Jul 2015)
+    Building Angular JS Application using Web
+API 2 in MVC 6
+   
+http://www.codeproject.com/Article.aspx?tag=198374993986275713&_z=6949118
 Bøger:
 
 
