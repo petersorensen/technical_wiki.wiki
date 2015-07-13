@@ -1,3 +1,5 @@
+https://www.google.dk/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=Getting+Started+with+ASP.NET+MVC+5
+
 Introduction (codeproject 4.5) :
 
 First MVC Application for Beginner's
