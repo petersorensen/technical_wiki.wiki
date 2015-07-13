@@ -1,4 +1,4 @@
-https://www.google.dk/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=Getting+Started+with+ASP.NET+MVC+5
+http://www.asp.net/mvc/overview/getting-started/introduction/getting-started
 
 Introduction (codeproject 4.5) :
 
