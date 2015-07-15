@@ -9,6 +9,7 @@ Introduktion*** (Rick Anderson): http://www.asp.net/mvc/overview/getting-started
 Autentifikation (Rick Anderson): https://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database/
 
 MVC & EF (Tom Dykstra): http://www.asp.net/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
+
 -----
 
 Introduction (codeproject 4.5) :
