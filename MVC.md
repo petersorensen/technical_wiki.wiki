@@ -2,12 +2,13 @@ BootStrap: http://www.tutorialspoint.com/bootstrap/bootstrap_grid_system.htm
 
 Less: http://lesscss.org/features/
 
-Rick Anderson (Microsoft) tutorials:
+Microsoft tutorials:
 
-Introduktion: http://www.asp.net/mvc/overview/getting-started/introduction/getting-started
+Introduktion*** (Rick Anderson): http://www.asp.net/mvc/overview/getting-started/introduction/getting-started
 
-Autentifikation: https://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database/
+Autentifikation (Rick Anderson): https://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database/
 
+MVC & EF (Tom Dykstra): http://www.asp.net/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
 -----
 
 Introduction (codeproject 4.5) :
