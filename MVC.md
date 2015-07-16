@@ -15,6 +15,8 @@ MVC & EF (Tom Dykstra): http://www.asp.net/mvc/overview/getting-started/getting-
 Passwords and sensitive data (Rick Anderson): http://www.asp.net/identity/overview/features-api/best-practices-for-deploying-passwords-and-other-sensitive-data-to-aspnet-and-azure
 
 Cross-site request forgery (Rick Anderson): http://www.asp.net/mvc/overview/security/xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages
+
+Excellent two part tutorial on Internationalization (Nadeem): http://afana.me/post/aspnet-mvc-internationalization.aspx
 -----
 
 Introduction (codeproject 4.5) :
