@@ -14,6 +14,8 @@ Deployment to Azure (Rick Anderson): https://azure.microsoft.com/en-us/documenta
 
 Seeding and Debugging (Rick Anderson): http://blogs.msdn.com/b/rickandy/archive/2013/02/12/seeding-and-debugging-entity-framework-ef-dbs.aspx
 
+Facebook etc.Autentication (Rick Anderson): http://www.asp.net/mvc/overview/security/create-an-aspnet-mvc-5-app-with-facebook-and-google-oauth2-and-openid-sign-on
+
 MVC & EF (Tom Dykstra): http://www.asp.net/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
 
 Passwords and sensitive data (Rick Anderson): http://www.asp.net/identity/overview/features-api/best-practices-for-deploying-passwords-and-other-sensitive-data-to-aspnet-and-azure
