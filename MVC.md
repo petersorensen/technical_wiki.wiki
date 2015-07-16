@@ -17,6 +17,8 @@ Passwords and sensitive data (Rick Anderson): http://www.asp.net/identity/overvi
 Cross-site request forgery (Rick Anderson): http://www.asp.net/mvc/overview/security/xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages
 
 Excellent two part tutorial on Internationalization (Nadeem): http://afana.me/post/aspnet-mvc-internationalization.aspx
+
+Formatting data in View (Brad  Wilson): http://bradwilson.typepad.com/blog/2009/10/aspnet-mvc-2-templates-part-1-introduction.html
 -----
 
 Introduction (codeproject 4.5) :
