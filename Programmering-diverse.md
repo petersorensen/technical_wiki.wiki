@@ -62,3 +62,15 @@ Sukesh (19 Jun 2015)
 Project in 7 Days.
    
 http://www.codeproject.com/Article.aspx?tag=198374993740165698&_z=6949118
+
+Design
+and Architecture
+
+    Learn C# Design patterns and Architecture patterns step
+by step with a project – Part 1
+     - Shivprasad koirala (14 Jul 2015)
+    In
+this article we will learn C# Design pattern and Architecture pattern Step by
+Step with a project.
+   
+http://www.codeproject.com/Article.aspx?tag=198374993833755721&_z=6949118
