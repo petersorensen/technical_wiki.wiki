@@ -71,6 +71,7 @@ http://www.codeproject.com/Article.aspx?tag=198374993834885722&_z=6949118
 Draw ASP.NET Chart using HTML5 and jQuery - syed shanu (15 Jul 2015).
 In this article we will see using ASP.NET,HTML5 and jQuery how to draw our charts like Line,Bar,Pie,Donut and Bubble Chart: http://www.codeproject.com/Article.aspx?tag=198374992953385722&_z=6949118
 
+Painting Tool - same author: http://www.codeproject.com/Articles/794617/ASP-NET-Web-Painting-TOOL-using-HTML
 
 Bøger:
 ----
