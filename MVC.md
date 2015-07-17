@@ -25,6 +25,7 @@ Cross-site request forgery (Rick Anderson): http://www.asp.net/mvc/overview/secu
 Excellent two part tutorial on Internationalization (Nadeem): http://afana.me/post/aspnet-mvc-internationalization.aspx
 
 Formatting data in View (Brad  Wilson): http://bradwilson.typepad.com/blog/2009/10/aspnet-mvc-2-templates-part-1-introduction.html
+
 -----
 
 Introduction (codeproject 4.5) :
@@ -63,7 +64,12 @@ Mostafa Asaduzzaman (6 Jul 2015)
 API 2 in MVC 6
    
 http://www.codeproject.com/Article.aspx?tag=198374993986275713&_z=6949118
+
+Breadcrumb in MVC - John C Rayan (15 Jul 2015) MvcSiteMapProvider Example: 
+http://www.codeproject.com/Article.aspx?tag=198374993834885722&_z=6949118
+
 Bøger:
+----
 
 
 Shape læser:
