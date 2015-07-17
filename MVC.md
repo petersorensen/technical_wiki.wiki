@@ -68,6 +68,10 @@ http://www.codeproject.com/Article.aspx?tag=198374993986275713&_z=6949118
 Breadcrumb in MVC - John C Rayan (15 Jul 2015) MvcSiteMapProvider Example: 
 http://www.codeproject.com/Article.aspx?tag=198374993834885722&_z=6949118
 
+Draw ASP.NET Chart using HTML5 and jQuery - syed shanu (15 Jul 2015).
+In this article we will see using ASP.NET,HTML5 and jQuery how to draw our charts like Line,Bar,Pie,Donut and Bubble Chart: http://www.codeproject.com/Article.aspx?tag=198374992953385722&_z=6949118
+
+
 Bøger:
 ----
 
