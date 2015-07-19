@@ -4,6 +4,10 @@ Less: http://lesscss.org/features/
 
 ---
 
+Mozilla Javascript: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes
+
+---
+
 Microsoft tutorials:
 
 Introduktion*** (Rick Anderson): http://www.asp.net/mvc/overview/getting-started/introduction/getting-started
