@@ -1,5 +1,7 @@
 BreadCrums: [[Home]]->[[Tegning i Browser]]
 
+Google grundlæggende html,css og javascript videoer : https://www.youtube.com/playlist?list=PL697D36B35F92E9E4
+
 SVG-Edit 2.4 :  https://code.google.com/p/svg-edit/ http://www.youtube.com/watch?v=zpC7b1ZJvvM
 
 TypeScript: http://www.typescriptlang.org/Tutorial
