@@ -89,3 +89,8 @@ link fra microsoft: https://www.microsoft.com/en-us/download/confirmation.aspx?i
 http://stackoverflow.com/questions/75705/how-to-read-write-dbase-iii-files-using-c-net-odbc-or-ole
 
 http://docs.30c.org/conn/Articles/Show/using-jet-in-64-bit-environments.html
+
+
+html:
+---
+http://www.html5rocks.com/en/tutorials/file/dndfiles/   -  læse filer fra PC
