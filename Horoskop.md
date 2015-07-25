@@ -1,5 +1,14 @@
 [[https://github.com/petersorensen/technical_wiki/wiki]]
 
+Microsoft
+launches new site offering free marketing education for companies and
+individuals
+    Market like Microsoft! Call your customers dinosaurs!
+   
+Source: WinBeta
+   
+http://www.codeproject.com/News.aspx?ntag=19837497505385730&_z=6949118
+
 # Vædder
 
 2015 bliver fyldt med dynamik og energi. Mulighederne bliver mange og de vil opstå på forskellige områder, som året går. Du vil være god til at finde et fundament for de innovative tanker og idéer, du kommer til at trække ud af ærmet regelmæssigt. Det bliver i år, du kommer til at nå dine personlige mål og leve op til dine idealer. Skyd efter stjernerne og vær ikke bange for at være for ambitiøs. I 2015 vil du opleve færre komplikationer end i 2014. Dette gælder for dig både personligt og professionelt. De udfordringer, du giver dig i kast med, byder på en højere intensitet og lavere dybde end førhen – og du kan ikke undgå at lære mere end du forventer. Det vil være svært for nogen eller noget at bremse dig. Din frygt bliver ingen sag for Mars, der akkompagnerer dig gennem hele året med energi og styrke til op over begge ører. Pluto får også lov at være med i 2015, hvilket formentlig vil gøre dig en anelse mere sentimental end du normalt er.
