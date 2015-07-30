@@ -14,6 +14,8 @@ Five Popular Myths about C++, Part 1
         http://www.codeproject.com/News.aspx?ntag=19837497466775504&_z=6949118   
 
 templates
+
+
 http://www.codeproject.com/Articles/257589/An-Idiots-Guide-to-Cplusplus-Templates-Part
 
     Installing and Using SQLite on Windows
@@ -74,3 +76,13 @@ this article we will learn C# Design pattern and Architecture pattern Step by
 Step with a project.
    
 http://www.codeproject.com/Article.aspx?tag=198374993833755721&_z=6949118
+
+
+    PDF File Writer C# Class Library (Version
+1.16.0 Unicode support)
+     - Uzi Granot (29 Jul 2015)
+    PDF File Writer is
+a C# .NET class library allowing applications to create PDF files. Version
+1.16.0 enhancements: Unicode text support and reduced memory requirements.
+   
+http://www.codeproject.com/Article.aspx?tag=198374989783135736&_z=6949118
