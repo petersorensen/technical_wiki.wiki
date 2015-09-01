@@ -11,4 +11,4 @@ https://github.com/blog/2041-improving-map-data-on-github
 
 
 
-artikel om tid/spatial analyse (japan)
+artikel om tid/spatial analyse (japan)  http://www.tandfonline.com/doi/full/10.1080/13658816.2012.724175#.VeX6Lvbtmko
