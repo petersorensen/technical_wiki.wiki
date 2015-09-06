@@ -39,3 +39,5 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 http://www.anchorenglish.com/about.htm
 
 [[Horoskop]]
+
+[[Fluid Dynamics]]
