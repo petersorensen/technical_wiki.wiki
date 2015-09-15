@@ -21,3 +21,4 @@ Verdensdata administrative, højde mv. http://www.diva-gis.org/gdata
 
 QGIS
 Workshop:  http://maps.cga.harvard.edu/qgis/wkshop/index.php
+http://www.qgistutorials.com/en/docs/getting_started_with_pyqgis.html
