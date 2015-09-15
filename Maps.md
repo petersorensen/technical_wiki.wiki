@@ -16,3 +16,7 @@ artikel om tid/spatial analyse (japan)  http://www.tandfonline.com/doi/full/10.1
 The design and composition of persuasive maps   http://www.tandfonline.com/doi/full/10.1080/15230406.2013.783450#.VeX8Svbtmko
 
  Point cloud management (3DReshaper, VRMesh, Point Tools, RealWorks, etc.)
+
+Verdensdata administrative, højde mv. http://www.diva-gis.org/gdata
+
+QGIS
