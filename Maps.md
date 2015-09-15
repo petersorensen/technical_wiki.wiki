@@ -20,3 +20,4 @@ The design and composition of persuasive maps   http://www.tandfonline.com/doi/f
 Verdensdata administrative, højde mv. http://www.diva-gis.org/gdata
 
 QGIS
+Workshop:  http://maps.cga.harvard.edu/qgis/wkshop/index.php
