@@ -24,3 +24,5 @@ Workshop:  http://maps.cga.harvard.edu/qgis/wkshop/index.php
 http://www.qgistutorials.com/en/docs/getting_started_with_pyqgis.html
 
 plugin exmple  http://www.digital-geography.com/build-qgis-plugin/#.VfhtRPntlBc
+
+http://www.digital-geography.com/top-5-qgis-plugins/#.Vf_QgPntmko
