@@ -86,3 +86,9 @@ a C# .NET class library allowing applications to create PDF files. Version
 1.16.0 enhancements: Unicode text support and reduced memory requirements.
    
 http://www.codeproject.com/Article.aspx?tag=198374989783135736&_z=6949118
+
+C / C++ Language
+
+ESJ: Extremely Simple JSON for C++,    Jerry Evans (22 Sep 2015)
+    Adding cross-platform round-trip JSON serialization to C++ classes
+http://www.codeproject.com/Article.aspx?tag=198374992637185792&_z=6949118
