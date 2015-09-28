@@ -15,3 +15,10 @@ http://www.codeproject.com/Article.aspx?tag=198374991458985698&_z=6949118
 
 diagrammer i browser:
 http://gojs.net/latest/samples/index.html med introduction http://gojs.net/latest/learn/index.html
+
+
+
+HTML / CSS
+From Indifferent to Responsive Web Design - Peter Leow (27 Sep 2015)
+    Learn to create a responsive web page.
+http://www.codeproject.com/Article.aspx?tag=198374994243195796&_z=6949118
