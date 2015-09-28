@@ -92,3 +92,6 @@ C / C++ Language
 ESJ: Extremely Simple JSON for C++,    Jerry Evans (22 Sep 2015)
     Adding cross-platform round-trip JSON serialization to C++ classes
 http://www.codeproject.com/Article.aspx?tag=198374992637185792&_z=6949118
+
+SQLite database in C#
+http://blog.tigrangasparian.com/2012/02/09/getting-started-with-sqlite-in-c-part-one/
