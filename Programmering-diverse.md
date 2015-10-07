@@ -95,3 +95,6 @@ http://www.codeproject.com/Article.aspx?tag=198374992637185792&_z=6949118
 
 SQLite database in C#
 http://blog.tigrangasparian.com/2012/02/09/getting-started-with-sqlite-in-c-part-one/
+
+Documenting APIs
+https://dzone.com/articles/6-tips-for-documenting-restful-apis?utm_source=Weekly%20Digest&utm_medium=email&utm_campaign=test
