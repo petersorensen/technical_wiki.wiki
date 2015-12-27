@@ -8,6 +8,8 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 
 [[XML]]
 
+[[Git, Rails and Heroku]]
+
 [[Programmering-diverse]]
 
 [[WindowsPhone]]
