@@ -90,7 +90,18 @@ http://stackoverflow.com/questions/75705/how-to-read-write-dbase-iii-files-using
 
 http://docs.30c.org/conn/Articles/Show/using-jet-in-64-bit-environments.html
 
+CheckBoxList in ASP.NET MVC
+- Mishra Sourabh (10 Jan 2016)
+This tip explains how to create a checkboxlist in MVC.
+http://www.codeproject.com/Article.aspx?tag=198374994444945901&_z=6949118
+
+C#
+Realtime MVC Application using n-tier architecture
+- Sandeep Neela (10 Jan 2016)
+
+http://www.codeproject.com/Article.aspx?tag=198374994449465901&_z=6949118
 
 html:
 ---
 http://www.html5rocks.com/en/tutorials/file/dndfiles/   -  læse filer fra PC
+
