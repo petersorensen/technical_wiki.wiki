@@ -22,3 +22,6 @@ HTML / CSS
 From Indifferent to Responsive Web Design - Peter Leow (27 Sep 2015)
     Learn to create a responsive web page.
 http://www.codeproject.com/Article.aspx?tag=198374994243195796&_z=6949118
+
+html7
+http://es6-features.org/#BlockScopedVariables
