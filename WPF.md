@@ -40,3 +40,5 @@ undersøg PRISM og WinRT
 
 AFAIK - as far as i know
 IMHO - inmy humble opinon
+
+http://www.codeproject.com/Articles/330177/Yet-another-Web-Camera-control
