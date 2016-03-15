@@ -2,6 +2,8 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 
 [[AI]]
 
+[[Angular JS]]
+
 [[WPF]]
 
 [[MVC]]
