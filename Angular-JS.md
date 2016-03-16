@@ -4,3 +4,5 @@ AngularJS - The Next Big Thing
 - Robin Rizvi (14 Mar 2016)
 Javascript MVW Framework
 http://www.codeproject.com/Article.aspx?tag=198374992446435965&_z=6949118
+
+http://www.codeproject.com/Articles/869712/AngularJS
