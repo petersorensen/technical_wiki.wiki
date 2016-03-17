@@ -28,6 +28,8 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 
 [[Maps]]
 
+[[Mobile]]
+
 [[Norge - Kort]]
 
 [[Test in Visual Studio]]
