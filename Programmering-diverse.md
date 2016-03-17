@@ -98,3 +98,6 @@ http://blog.tigrangasparian.com/2012/02/09/getting-started-with-sqlite-in-c-part
 
 Documenting APIs
 https://dzone.com/articles/6-tips-for-documenting-restful-apis?utm_source=Weekly%20Digest&utm_medium=email&utm_campaign=test
+
+Hvor hurtige er de forskellige programmeringssprog:
+https://smalltalkrenaissance.wordpress.com/2015/02/16/smalltalks-proven-productivity/
