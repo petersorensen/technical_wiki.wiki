@@ -32,6 +32,8 @@ BreadCrums: [[Home]]->[[technical_wiki]]->[[wiki]]
 
 [[Norge - Kort]]
 
+[[Ruby]]
+
 [[Test in Visual Studio]]
 
 [[Tegning i Browser]]
