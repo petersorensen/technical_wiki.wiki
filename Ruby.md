@@ -100,4 +100,8 @@ http://alexlod.com/2011/11/21/getting-started-with-android/
 Amazon AWS marked
 http://apps.lakequincy.com/click/13359?_z=7622139
 
+Many-to-Many relationships
+http://jeffthomas.xyz/many-to-many-relationships-in-rails
+
+
 
