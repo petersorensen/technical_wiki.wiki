@@ -31,3 +31,8 @@ Drawing shapes on spatial tiles with SQL CLR
 - Den367 (7 Dec 2015)
 Short glance at drawing on geographical tiles by using of Microsoft.SqlServer.Types assembly.
 http://www.codeproject.com/Article.aspx?tag=198374994280205867&_z=6949118
+
+2D Polyline Vertex Smoothing
+- veen_rp (17 Apr 2016)
+Smooth a 2D polyline through interpolation (Catmull-Rom) or approximation (Chaikin)
+http://www.codeproject.com/Article.aspx?tag=198374995016915999&_z=6949118
