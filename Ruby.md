@@ -11,6 +11,10 @@ https://www.youtube.com/watch?v=ndBKSjAbemo&ebc=ANyPxKpcNh6vTc_MPq1nRJ1QD3W29jVC
 grapher:
 https://www.youtube.com/watch?v=yBMQTi_SjfU&ebc=ANyPxKpMW0h4AZoBwS5P8DE5NpgUVxyz_fAAgk9pWKot09tFoBjdos3Y3IIKKcVKPCV5J1KFYXB5OdLvlEovsPnXLhMe0Qx3iQ
 
+New debugger finds security flaws in popular web apps
+Peculiarities in Ruby on Rails. You're being a little redundant there. 
+Source: Science Daily
+http://www.codeproject.com/News.aspx?ntag=19837497576005999&_z=6949118 
 
 FRA SAAS KURSUS
 Cucumber screencasts:
