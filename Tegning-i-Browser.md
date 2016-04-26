@@ -25,3 +25,7 @@ http://www.codeproject.com/Article.aspx?tag=198374994243195796&_z=6949118
 
 Javascript 6  
 http://es6-features.org/#BlockScopedVariables
+
+
+Pretty Javascript
+http://jsbeautifier.org/
