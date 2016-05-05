@@ -6,3 +6,7 @@ Javascript MVW Framework
 http://www.codeproject.com/Article.aspx?tag=198374992446435965&_z=6949118
 
 http://www.codeproject.com/Articles/869712/AngularJS
+
+
+Javascript
+http://www.codeproject.com/Articles/1006192/JavaScript-Summary
