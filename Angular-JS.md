@@ -8,5 +8,5 @@ http://robinrizvi.blogspot.dk/2016/05/angularjs-next-big-thing.html
 http://www.codeproject.com/Articles/869712/AngularJS
 
 
-Javascript
+Javascript  overview
 http://www.codeproject.com/Articles/1006192/JavaScript-Summary
