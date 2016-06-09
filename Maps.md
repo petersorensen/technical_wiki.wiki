@@ -36,3 +36,7 @@ http://www.codeproject.com/Article.aspx?tag=198374994280205867&_z=6949118
 - veen_rp (17 Apr 2016)
 Smooth a 2D polyline through interpolation (Catmull-Rom) or approximation (Chaikin)
 http://www.codeproject.com/Article.aspx?tag=198374995016915999&_z=6949118
+
+
+Grafik-programmer
+creativebloq.com/design-tools/data-visualization-712402
