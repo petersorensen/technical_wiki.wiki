@@ -40,3 +40,6 @@ http://www.codeproject.com/Article.aspx?tag=198374995016915999&_z=6949118
 
 Grafik-programmer
 creativebloq.com/design-tools/data-visualization-712402
+
+HTML canvas cheat sheet:
+https://simon.html5.org/dump/html5-canvas-cheat-sheet.html
