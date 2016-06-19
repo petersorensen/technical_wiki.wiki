@@ -10,3 +10,7 @@ http://www.codeproject.com/Articles/869712/AngularJS
 
 Javascript  overview
 http://www.codeproject.com/Articles/1006192/JavaScript-Summary
+
+"This" i javascript:
+http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/
+
