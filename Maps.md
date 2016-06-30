@@ -37,6 +37,11 @@ http://www.codeproject.com/Article.aspx?tag=198374994280205867&_z=6949118
 Smooth a 2D polyline through interpolation (Catmull-Rom) or approximation (Chaikin)
 http://www.codeproject.com/Article.aspx?tag=198374995016915999&_z=6949118
 
+GMaps v1.1.12 - Google Maps/Routing/StreetView All-in-1 
+- Avelino Ferreira (29 Jun 2016)
+Don't care about Google Maps/Routing/StreetView programming. This Control gives your WinForms applications the power of Google Maps API v3
+http://www.codeproject.com/Article.aspx?tag=198374992235096072&_z=6949118
+
 
 Grafik-programmer
 creativebloq.com/design-tools/data-visualization-712402
