@@ -108,4 +108,7 @@ Many-to-Many relationships
 http://jeffthomas.xyz/many-to-many-relationships-in-rails
 
 
-
+I wanna go fast: HTTPS' massive speed advantage
+The 'S' stands for speed! 
+Source: Troy Hunt
+http://www.codeproject.com/News.aspx?ntag=19837497545006097&_z=6949118 
