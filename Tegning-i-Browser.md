@@ -29,3 +29,8 @@ http://es6-features.org/#BlockScopedVariables
 
 Pretty Javascript
 http://jsbeautifier.org/
+
+My favorite regex of all time
+    Any ideas what this regexp matches?
+    Source: good coders code, great reuse
+    http://www.codeproject.com/News.aspx?ntag=19837497442434747&_z=6949118
