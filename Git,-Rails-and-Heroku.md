@@ -21,3 +21,6 @@ http://git-scm.com/book/en/Git-Basics-Recording-Changes-to-the-Repository
 git on windows:
 
 http://timclem.wordpress.com/2012/03/01/mind-the-end-of-your-line/
+
+Recently I needed to create a regular expression to validate the format of a comma-separated list of email addresses. Just thought I’d share the result in case it is of use to anyone:
+\w+@\w+\.\w+(,\s*\w+@\w+\.\w+)*
