@@ -17,4 +17,7 @@ http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-
 Angular 2 release party
 https://dzone.com/articles/angular-2-released?edition=217192&utm_source=Spotlight&utm_medium=email&utm_campaign=web%20dev%202016-09-29
 
+Reactive programming:
+https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+
 
