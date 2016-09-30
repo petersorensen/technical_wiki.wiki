@@ -14,3 +14,7 @@ http://www.codeproject.com/Articles/1006192/JavaScript-Summary
 "This" i javascript:
 http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/
 
+Angular 2 release party
+https://dzone.com/articles/angular-2-released?edition=217192&utm_source=Spotlight&utm_medium=email&utm_campaign=web%20dev%202016-09-29
+
+
