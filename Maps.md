@@ -11,6 +11,8 @@ https://www.zeemaps.com/edit/Ur5lSSF8BjFQ0KnkG8wcHg
 https://github.com/blog/2041-improving-map-data-on-github
 
 
+QGIS Tutorial:
+http://docs.qgis.org/2.14/en/docs/training_manual/index.html
 
 
 artikel om tid/spatial analyse (japan)  http://www.tandfonline.com/doi/full/10.1080/13658816.2012.724175#.VeX6Lvbtmko
