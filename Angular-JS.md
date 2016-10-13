@@ -20,6 +20,12 @@ https://dzone.com/articles/angular-2-released?edition=217192&utm_source=Spotligh
 Reactive programming:
 https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
-
 Simpelt eksempel på Angular tabeller:
 http://embed.plnkr.co/tqQvpE/
+
+Anglar kursus
+https://www.codecademy.com/learn/learn-angularjs
+
+Angular url parameters: eksempel:
+http://plnkr.co/edit/r2JhV4PcYpKJdBCwHIWS?p=preview
+
